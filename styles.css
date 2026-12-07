@@ -722,6 +722,50 @@ body.nav-open .nav {
   text-align: center;
 }
 
+/* Credit score CTA */
+.credit-cta {
+  padding: 0 0 3.5rem;
+}
+
+.credit-cta__card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 1.5rem;
+  padding: 1.75rem 1.75rem;
+  border-radius: var(--radius);
+  background: linear-gradient(120deg, var(--blue-soft), var(--green-soft));
+  border: 1px solid var(--blue-tint);
+  box-shadow: var(--shadow);
+}
+
+.credit-cta__icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--green);
+  font-size: 1.6rem;
+}
+
+.credit-cta__text {
+  flex: 1 1 280px;
+}
+
+.credit-cta__text h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  color: var(--blue-deep);
+}
+
+.credit-cta__text p {
+  margin: 0;
+  color: var(--muted);
+}
+
 /* About */
 .about {
   padding: 3.5rem 0;
