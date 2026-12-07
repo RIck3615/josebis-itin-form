@@ -739,16 +739,19 @@ body.nav-open .nav {
   box-shadow: var(--shadow);
 }
 
-.credit-cta__icon {
+.credit-cta__logo {
   flex: 0 0 auto;
-  display: grid;
-  place-items: center;
-  width: 3.5rem;
-  height: 3.5rem;
-  border-radius: 50%;
+  display: block;
+  padding: 0.4rem 0.6rem;
+  border-radius: 12px;
   background: var(--white);
-  color: var(--green);
-  font-size: 1.6rem;
+  box-shadow: 0 4px 14px rgba(40, 93, 161, 0.1);
+}
+
+.credit-cta__logo img {
+  display: block;
+  width: 132px;
+  height: auto;
 }
 
 .credit-cta__text {
